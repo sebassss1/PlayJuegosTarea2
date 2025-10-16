@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:theme="@style/ThemeOverlay.MaterialComponents.Dark.ActionBar">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/red"
+            app:title="Play Juegos"
+            app:titleTextColor="@android:color/white" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+
+        <!-- Botón PLAY -->
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:fontFamily="serif"
+            android:gravity="center"
+            android:text="Play Juegos"
+            android:textSize="30sp"
+            android:textStyle="italic" />
+
+        <Button
+            android:id="@+id/button"
+            android:layout_width="274dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="15dp"
+            android:text="PLAY" />
+
+        <!-- Botón NEW PLAYER -->
+        <Button
+            android:id="@+id/button1"
+            android:layout_width="274dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="15dp"
+            android:text="NEW PLAYER" />
+
+        <!-- Botón PREFERENCES -->
+        <Button
+            android:id="@+id/button2"
+            android:layout_width="267dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="15dp"
+            android:text="PREFERENCES" />
+
+        <!-- Botón ABOUT -->
+        <Button
+            android:id="@+id/button3"
+            android:layout_width="267dp"
+            android:layout_height="wrap_content"
+            android:text="ABOUT" />
+
+
+
+    </LinearLayout>
+
+</LinearLayout>
